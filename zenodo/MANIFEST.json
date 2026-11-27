@@ -1,0 +1,54 @@
+{
+  "title": "Machine-Checked Unsatisfiability Certificates for HWMCC 6s516",
+  "version": "1.0.0",
+  "resource_type": "Dataset",
+  "creator": "Takarashima, Kenshirou",
+  "source": {
+    "record": "https://zenodo.org/records/11428010",
+    "zip_url": "https://zenodo.org/records/11428010/files/sat-competition-2022-main-benchmarks.zip?download=1",
+    "zip_bytes": 5137867378,
+    "zip_range_first": 3177858730,
+    "zip_range_last": 3178571885,
+    "zip_range_sha256": "65e2f92f046692a3d170317ebe12ff3e8a9c5b46ac4f321ec2bddea772817fa7",
+    "zip_member_deflate_bytes": 712834,
+    "member": "hwmcc15deep-6s516r-k18-sc2017.cnf.xz",
+    "member_bytes": 712724,
+    "member_sha256": "66cc6d7ccd9b329be3ba985bf320a15ab86f7461ea71350326d931a88d83087c",
+    "cnf_bytes": 2472727,
+    "cnf_sha256": "110b5e9bf45a82281da8f0bed38145790c330a5e11c309e4cda9e734adc25bf5",
+    "variables": 51996,
+    "clauses": 147556
+  },
+  "benchmark_result": "UNSAT",
+  "certificates": [
+    {
+      "filename": "hwmcc_6s516_veripb.pbp.gz",
+      "checker": "VeriPB",
+      "checker_version": "VeriPB 3.0.2",
+      "result": "VERIFIED_UNSAT",
+      "bytes": 803088183,
+      "sha256": "61527b0dbc26bbe23ce20a6f81f59e883ccbe76120d9cb93ed88c434db29d360",
+      "uncompressed_bytes": 4138943545,
+      "uncompressed_sha256": "a125df92446ac89e20528b91181ba2c8c72c4c197c56088286037752b80a9ba1"
+    },
+    {
+      "filename": "hwmcc_6s516_cakepb.pbp.gz",
+      "checker": "CakePB",
+      "checker_version": "CakePB CP2026",
+      "result": "VERIFIED_UNSAT",
+      "bytes": 802396450,
+      "sha256": "0cf7557724f16fb3269fc7858feb987dc0812b2ee64eebabb84804273ed6ad8a",
+      "uncompressed_bytes": 4147952681,
+      "uncompressed_sha256": "2f4435f282b64459f9bc619a90a5277d1049d64fb193a6f6fb3da76208abd705"
+    }
+  ],
+  "verification_host": {
+    "processor": "Intel Core i7-13700H",
+    "ram_gb": 64,
+    "environment": "Ubuntu 24.04 on x86-64 WSL2"
+  },
+  "rights": {
+    "proofs_and_documents": "CC-BY-4.0",
+    "verification_script": "MIT"
+  }
+}

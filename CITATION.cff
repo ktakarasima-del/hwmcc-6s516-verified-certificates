@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the version archived on Zenodo."
+title: "Machine-Checked Unsatisfiability Certificates for HWMCC 6s516"
+type: dataset
+authors:
+  - family-names: Takarashima
+    given-names: Kenshirou
+doi: "10.5281/zenodo.24485477"
+url: "https://zenodo.org/records/24485477"
+version: "1.0.0"
+date-released: "2026-11-24"
